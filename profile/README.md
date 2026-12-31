@@ -26,6 +26,7 @@
 | Progetto | Descrizione | Link |
 |---|---|---|
 | **NutriPath** — Coaching & Clinical Platform | Piattaforma per professionisti della nutrizione: piani alimentari con giornate indipendenti e alternative per pasto, misurazioni corporee, calcoli, agenda, fatturazione locale, italiano/inglese. DEMO web senza login e versione installabile Windows. | [▶ Prova la DEMO](https://thryviasolutions.github.io/nutripath/) · [Codice](https://github.com/ThryviaSolutions/nutripath) |
+| **NutriPython** — Coaching & Clinical Platform, Python Edition | Versione Python totalmente installabile di NutriPath, progetto privato del team: dipendenze gratuite (FastAPI, uvicorn, pydantic, platformdirs, pywebview), dati locali con backup, pacchetto portable e build exe Windows. | [⬇ Scarica il pacchetto (team)](https://github.com/ThryviaSolutions/nutripython/raw/main/NutriPython.zip) · [Repository privata](https://github.com/ThryviaSolutions/nutripython) |
 | **Mammut** | Nuovo progetto in sviluppo, repository privata con accesso riservato al team. | [Repository (team)](https://github.com/ThryviaSolutions/mammut-ris) |
 
 ## 🛠 Cosa facciamo / What we do
